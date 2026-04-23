@@ -1,0 +1,34 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <title>MiniCraft 2D Mobile</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <main class="app">
+    <header class="hud">
+      <h1>MiniCraft 2D</h1>
+      <p>Toque para colocar/quebrar blocos</p>
+    </header>
+
+    <section class="toolbar" id="toolbar"></section>
+
+    <div class="canvas-wrap">
+      <canvas id="game" width="768" height="512" aria-label="Jogo MiniCraft 2D"></canvas>
+    </div>
+
+    <section class="mobile-controls">
+      <div class="dpad">
+        <button data-move="left">◀</button>
+        <button data-move="jump">▲</button>
+        <button data-move="right">▶</button>
+      </div>
+      <button id="toggleBreak" class="break-btn">Modo: Colocar</button>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
